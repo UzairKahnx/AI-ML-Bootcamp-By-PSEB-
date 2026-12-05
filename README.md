@@ -4,4 +4,4 @@ Repository for assignments, notebooks, datasets, and machine learning experiment
 
 ## Assignments
 
-- `AI_Usage_Satisfaction_Regression_/` — Data cleaning, feature encoding, scaling, and regression model comparison (Linear Regression, Decision Tree, Random Forest) predicting `Satisfaction_Score`.
+- [`AI_Usage_Satisfaction_Regression_/`](./AI_Usage_Satisfaction_Regression_/) — Data cleaning, feature encoding, scaling, and regression model comparison (Linear Regression, Decision Tree, Random Forest) predicting `Satisfaction_Score`.
